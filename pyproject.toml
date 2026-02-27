@@ -3,7 +3,7 @@ name = "py-yr2-cp-2"
 version = "0.1.0"
 description = "Контрольная точка 2. Списки"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = []
 
 [dependency-groups]
